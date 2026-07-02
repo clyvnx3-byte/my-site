@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  background: #050510;
+  color: white;
+  overflow: hidden;
+}
+
+/* Enter */
+#enter {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  cursor: pointer;
+  z-index: 999;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+
+/* Card */
+.card {
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+}
+
+/* Avatar */
+.avatar {
+  width: 100px;
+  border-radius: 50%;
+}
+
+/* Name */
+h1 {
+  font-size: 22px;
+}
+
+/* Links */
+.links a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
